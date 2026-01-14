@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brisa d’Aveiro - Brunch de Sobremesas</title>
+    <meta name="description" content="Brunch de sobremesas fine dining com tema marinho em Aveiro. Reserve sua experiência única inspirada na Ria de Aveiro.">
+    <meta name="keywords" content="brunch de sobremesas Aveiro, pastelaria de autor, experiência gastronômica Aveiro, menus por momentos">
+    <style>
+        /* Reset e base */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; color: #000; background: #fff; line-height: 1.6; }
+        a { text-decoration: none; color: inherit; }
+        
+        /* Menu fixo */
+        nav { position: fixed; top: 0; width: 100%; background: rgba(0,0,0,0.9); z-index: 100; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; }
+        nav a { color: #FFD700; margin: 0 15px; font-weight: bold; transition: color 0.3s; }
+        nav a:hover { color: #6A0DAD; }
+        nav .logo { font-size: 1.5em; color: #FFD700; }
+        
+        /* Seções */
+        section { padding: 100px 20px; min-height: 100vh; }
+        #home { background: url('https://via.placeholder.com/1920x1080/000080/FFD700?text=Mesa+de+Brunch+Marinho') no-repeat center/cover; color: #fff; text-align: center; display: flex; flex-direction: column; justify-content: center; }
+        #sobre { background: #f0f0f0; }
+        #menus { background: #fff; }
+        #reservas { background: #000080; color: #fff; }
+        #galeria { background: #f0f0f0; }
+        #contacto { background: #000; color: #fff; }
+        
+        /* Hero */
+        .hero h1 { font-size: 3em; margin-bottom: 20px; }
+        .hero p { font-size: 1.2em; margin-bottom: 30px; }
+        .cta { background: #6A0DAD; color: #fff; padding: 15px 30px; border-radius: 5px; font-weight: bold; transition: background 0.3s; }
+        .cta:hover { background: #FFD700; color: #000; }
+        
+        /* Menus */
+        .menu-item { margin: 20px 0; padding: 20px; border: 1px solid #ddd; border-radius: 10px; background: #fff; }
+        .menu-item img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; }
+        .menu-item h3 { color: #6A0DAD; margin: 10px 0; }
+        
+        /* Galeria */
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .gallery img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; transition: transform 0.3s; }
+        .gallery img:hover { transform: scale(1.05); }
+        
+        /* Formulário */
+        form { max-width: 500px; margin: 0 auto; }
+        input, select, textarea { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 5px; }
+        button { background: #FFD700; color: #000; padding: 15px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+        
+        /* Responsivo */
+        @media (max-width: 768px) { nav { flex-direction: column; } .hero h1 { font-size: 2em; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">🌊 Brisa d’Aveiro</div>
+        <div>
+            <a href="#home">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#menus">Menus</a>
+            <a href="#reservas">Reservas</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <h1>Brisa d’Aveiro — onde a sobremesa se torna experiência</h1>
+        <p>Descubra um brunch de sobremesas único, com sabores inspirados na tradição portuguesa e na Ria de Aveiro. Uma experiência sensorial intimista e sofisticada.</p>
+        <a href="#reservas" class="cta">Reserve a sua experiência</a>
+    </section>
+
+    <section id="sobre">
+        <h2>Sobre / História</h2>
+        <p>O Brisa d’Aveiro nasce da vontade de criar um espaço de pastelaria experiencial, onde cada sobremesa conta uma história ligada à região. Nossa filosofia é luxo discreto, atenção ao detalhe, valorização de ingredientes locais e frescos. Sustentabilidade: utilizamos ingredientes sazonais, fornecedores locais e embalagens eco-friendly. Espaço intimista com 16 lugares, serviço por momentos e atenção personalizada.</p>
+        <p><strong>Valores:</strong> Luxo discreto e identidade local.</p>
+        <img src="https://via.placeholder.com/800x400/000080/FFD700?text=Ria+de+Aveiro" alt="Ria de Aveiro" style="width:100%; margin-top:20px;">
+    </section>
+
+    <section id="menus">
+        <h2>Menus de Brunch de Sobremesas</h2>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/400x200/6A0DAD/FFD700?text=Brisa+Atlântica" alt="Brisa Atlântica">
+            <h3>Brisa Atlântica – Menu de 3 momentos (25 €/pessoa)</h3>
+            <p><strong>Salgados:</strong> Mini brioches de camarão com mousse leve e gotas de molho cítrico. Tartellete de algas e queijo de cabra com crocante de sésamo.</p>
+            <p><strong>Doces:</strong> Onda: Bavaroise de mirtilo e iogurte com coulis azul translúcido e pérolas de chocolate branco.</p>
+            <p><strong>Harmonização:</strong> Ria (mocktail de mirtilo).</p>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/400x200/6A0DAD/FFD700?text=Brisa+da+Ria" alt="Brisa da Ria">
+            <h3>Brisa da Ria – Menu de 5 momentos (30 €/pessoa)</h3>
+            <p><strong>Salgados:</strong> Mini brioches de camarão. Tartellete de algas e queijo de cabra.</p>
+            <p><strong>Doces:</strong> Onda: Bavaroise de mirtilo. Ostra: Casca de chocolate branco com mousse de baunilha e pérola de lichia. Esfera: Creme de frutos do mar com toque de limão e areia de pão torrado.</p>
+            <p><strong>Harmonização:</strong> Maré (espumante com licor).</p>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/400x200/6A0DAD/FFD700?text=Brisa+Submersa" alt="Brisa Submersa">
+            <h3>Brisa Submersa – Menu de 7 momentos (35 €/pessoa)</h3>
+            <p><strong>Salgados:</strong> Mini brioches de camarão. Tartellete de algas e queijo de cabra. Mini empada de cogumelos selvagens.</p>
+            <p><strong>Doces:</strong> Onda: Bavaroise de mirtilo. Ostra: Casca de chocolate branco. Esfera: Creme de frutos do mar. Moliceiro Submerso: Moliceiro em chocolate com cremoso de ovos moles e toque dourado.</p>
+            <p><strong>Harmonização:</strong> Doce (gin artesanal) ou Café de especialidade.</p>
+        </div>
+    </section>
+
+    <section id="reservas">
+        <h2>Reservas</h2>
+        <p>Limite: 16 lugares por turno. Escolha dia, turno e confirme.</p>
+        <form id="reservaForm">
+            <select id="dia" required>
+                <option value="">Escolha o dia</option>
+                <option value="2023-10-01">01/10/2023</option>
+                <!-- Adicione mais datas -->
+            </select>
+            <select id="turno" required>
+                <option value="">Escolha o turno</option>
+                <option value="manha">Manhã</option>
+                <option value="almoco">Almoço</option>
+            </select>
+            <input type="number" id="pessoas" placeholder="Número de pessoas" min="1" max="16" required>
+            <input type="text" id="nome" placeholder="Nome" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="tel" id="telefone" placeholder="Telefone" required>
+            <textarea id="notas" placeholder="Notas especiais"></textarea>
+            <button type="submit">Reservar</button>
+        </form>
+    </section>
+
+    <section id="galeria">
+        <h2>Galeria</h2>
+        <div class="gallery">
+            <img src="https://via.placeholder.com/300x200/FFD700/000?text=Prato+Individual" alt="Prato Individual">
+            <img src="https://via.placeholder.com/300x200/FFD700/000?text=Mesa+Completa" alt="Mesa Completa">
+            <img src="https://via.placeholder.com/300x200/FFD700/000?text=Bastidores" alt="Bastidores">
+            <img src="https://via.placeholder.com/300x200/FFD700/000?text=Loiças" alt="Loiças">
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p><strong>Localização:</strong> Rua da Ria, Aveiro (próxima à Ria).</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3048.5!2d-8.75!3d40.64!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd239!2sAveiro!5e0!3m2!1sen!2spt!4v1630000000000" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        <p><strong>Horário:</strong> Época baixa: Quinta a Domingo. Época alta: Fechado apenas 1 dia/semana.</p>
+        <p><strong>Telefone:</strong> +351 123 456 789 | <strong>Email:</strong> info@brisadaveiro.pt</p>
+        <form>
+            <input type="text" placeholder="Nome">
+            <input type="email" placeholder="Email">
+            <textarea placeholder="Mensagem"></textarea>
+            <button>Enviar</button>
+        </form>
+        <p>Partilhe a sua experiência connosco! <a href="https://instagram.com/brisadaveiro" target="_blank">Instagram</a> | <a href="https://facebook.com/brisadaveiro" target="_blank">Facebook</a></p>
+    </section>
+
+    <script>
+        // Scroll suave
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        // Simulação de reserva
+        document.getElementById('reservaForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Reserva confirmada! Receberá um email em breve.');
+            // Em produção, envie para backend
+        });
+    </script>
+</body>
+</html>
